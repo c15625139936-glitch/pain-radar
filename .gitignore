@@ -9,9 +9,10 @@ __pycache__/
 *.pyc
 *.pyo
 
-# 运行产物（示例输出见 samples/）
-out_*/
-reports/
+# 运行产物（根目录；示例输出见 samples/）
+/out/
+/out_*/
+/reports/
 pages/*.txt
 !pages/.gitkeep
 
