@@ -1,0 +1,20 @@
+# 密钥（不要提交）
+.env
+.env.local
+.env*.local
+
+# 数据库与 Python 缓存
+*.db
+__pycache__/
+*.pyc
+*.pyo
+
+# 运行产物（示例输出见 samples/）
+out_*/
+reports/
+pages/*.txt
+!pages/.gitkeep
+
+# 系统与日志
+.DS_Store
+*.log
